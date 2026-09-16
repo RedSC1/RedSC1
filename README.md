@@ -186,7 +186,8 @@
         <strong><a href="https://github.com/RedSC1/lunaeph">LunaEph</a></strong>
         <code>Python</code> <code>Experiment</code> <code>Apache-2.0</code><br>
         纯 Python 的轻量占星星历实验；支持 −3000～+3000 年。<br>
-        <em>An experimental pure-Python astrology ephemeris.</em>
+        <strong>⚠️ 警告：此仓库完全由 AI 自动生成，许多实现存在大量 Bug 和未经验证的近似，请不要使用。</strong><br>
+        <em>An experimental pure-Python astrology ephemeris. <strong>Warning: fully AI-generated, with known risks of bugs and unvalidated approximations. Do not use.</strong></em>
       </p>
       <p>
         <strong><a href="https://github.com/RedSC1/taiyin-ephemeris-semi-analytic">Taiyin Ephemeris — Semi-Analytic</a></strong>

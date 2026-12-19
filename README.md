@@ -45,7 +45,7 @@
 | 项目 / Project | 技术栈 / Stack | 简介 / Description |
 | --- | --- | --- |
 | [**OpenDestiny Web**](https://github.com/RedSC1/opendestiny-web) | `React` `TS` [Mixed licenses](https://github.com/RedSC1/opendestiny-web/blob/main/LICENSING.md) | 本地优先在线排盘与历法工具站：八字、紫微（−6000～10000 年）、塔罗、万年历与气朔，支持简繁中文与 JSON 导入导出 · [**在线使用 / Live**](https://tools.redsc1.com)<br>*Local-first web app for BaZi, Ziwei, tarot, and Chinese calendars with local storage and JSON import/export.* |
-| [**OpenDestiny Flutter**](https://github.com/RedSC1/opendestiny-flutter) | `Flutter` `MIT` | 跨平台排盘应用，包含紫微斗数与八字功能（支持天文年 −4712～9999 年）。<br>*Cross-platform Flutter app for BaZi and Ziwei Doushu charts (astronomical years −4712 to 9999).* |
+| [**OpenDestiny Flutter**](https://github.com/RedSC1/opendestiny-flutter) | `Flutter` `MIT` | 跨平台排盘应用，包含紫微斗数与八字功能（基于早期版本的 `ziwei_core` / `bazi_core`，支持天文年 −4712～9999 年）。<br>*Cross-platform Flutter app for BaZi and Ziwei Doushu charts (built on earlier versions of `ziwei_core` / `bazi_core`, astronomical years −4712 to 9999).* |
 
 ## 🧭 早期作品 / Early Works
 

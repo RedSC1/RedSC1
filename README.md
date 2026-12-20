@@ -7,7 +7,7 @@
 
 很多项目都起源于一个很简单的问题：现有工具不够顺手，或者我想知道它底层到底是怎么算的，于是就自己（~~AI~~）写了一套。
 
-💻 **C++ · C · Dart · TypeScript · Python · WebAssembly**
+💻 **C++ · C · Rust · Dart · TypeScript · Python · WebAssembly**
 
 📚 [**API 文档 / Docs**](https://docs.redsc1.com) · 🌐 [**个人网站 / Website**](https://www.redsc1.com) · 🛠️ [**在线工具 / Tools**](https://tools.redsc1.com) · 📦 [**全部仓库 / Repositories**](https://github.com/RedSC1?tab=repositories)
 
@@ -24,6 +24,7 @@
 | 项目 / Project | 技术栈 / Stack | 简介 / Description | 文档 / Docs |
 | --- | --- | --- | --- |
 | [**Taiyin Ephemeris**](https://github.com/RedSC1/taiyin-ephemeris) | `C++11` `C ABI` `MPL-2.0` | 可嵌入的高性能天文历算内核：JPL SPK / OPM2（全量 DE441 覆盖约 −13,200～17,191 年）、视位置、天象、日月食、月掩、恒星、中国历法、占星及可选八字/紫微扩展。<br>*Embeddable C++ astronomy engine with JPL SPK/OPM2, observations, events, eclipses, fixed stars, Chinese calendars, astrology, and optional BaZi/Ziwei modules.* | [中文](https://docs.redsc1.com/taiyin/) · [EN](https://docs.redsc1.com/en/taiyin/) |
+| [**RustEph**](https://github.com/RedSC1/rust-eph) | `Rust` [`rust-eph`](https://crates.io/crates/rust-eph) [Mixed licenses](https://github.com/RedSC1/rust-eph/blob/main/NOTICE.md) | 原生 Rust 高精度星历引擎：内置半解析系列（含 12 颗内置卫星与 4 个物理中心）、显式 JPL SPK / OPM2 加载、天象日月食、恒星与占星计算（不含中国历法/八字/紫微）。<br>*Native Rust ephemeris engine (`rust-eph`): built-in analytical series (with 12 satellites & 4 physical centers), explicit JPL SPK/OPM2 loading, events, eclipses, fixed stars, and astrology (no Chinese calendar/BaZi/Ziwei).* | [中文](https://docs.redsc1.com/rusteph/) · [EN](https://docs.redsc1.com/en/rusteph/) |
 | [**py-ephemeris**](https://github.com/RedSC1/py-ephemeris) | `Python` `MPL-2.0` | Taiyin 官方 Python 绑定（内置 DE442 OPM2 与轻星表，含 `py-ephemeris-bazi` / `py-ephemeris-ziwei` 扩展包）。<br>*Official Python bindings for Taiyin with bundled DE442 OPM2 data and optional BaZi/Ziwei packages.* | [中文](https://docs.redsc1.com/py-ephemeris/) · [EN](https://docs.redsc1.com/en/py-ephemeris/) |
 | [**js-ephemeris**](https://github.com/RedSC1/js-ephemeris) | `TypeScript` `WASM` `MPL-2.0` | Taiyin 官方 JS/TS WebAssembly 绑定，支持浏览器与 Node.js（含 `js-bazi` / `js-ziwei`）。<br>*Official JavaScript/TypeScript WebAssembly bindings for browsers and Node.js, with optional BaZi/Ziwei packages.* | [中文](https://docs.redsc1.com/js-ephemeris/) · [EN](https://docs.redsc1.com/en/js-ephemeris/) |
 | [**dart-ephemeris**](https://github.com/RedSC1/dart-ephemeris) | `Dart` `FFI` `MPL-2.0` | Taiyin 官方 Dart 绑定，支持 Native FFI 与 Web（含 `bazi` / `ziwei` / `ephemeris_data`）。<br>*Official Dart bindings for Taiyin supporting Native FFI and Web, with optional BaZi/Ziwei and data packages.* | [中文](https://docs.redsc1.com/dart-ephemeris/) · [EN](https://docs.redsc1.com/en/dart-ephemeris/) |
